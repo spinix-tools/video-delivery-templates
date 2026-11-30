@@ -37,6 +37,10 @@ The examples describe what a (fictional) client asked for. They are **not** plat
 
 You can check by hand with the checklist. If you deliver many versions, [Video Delivery Checker](https://spinix0.gumroad.com/l/video-delivery-checker) is a small offline HTML tool (paid, made by the author of this repository) that compares the video files you select in your browser with a requirements list: missing, extra and duplicate files, width, height and duration. It does not check codec, frame rate, audio or content.
 
+## Sample delivery (for trying Video Delivery Checker)
+
+[`samples/Video-Delivery-Checker-Sample-Delivery.zip`](samples/Video-Delivery-Checker-Sample-Delivery.zip) (5.4 KB) is a fictional delivery: one file name, `Lantern_en_social_intro_V03.mp4`, once as a readable 1-second clip and once as an intentionally truncated copy, with `checklist.csv` and the CSV/HTML reports the checker produced for each. The readable clip matches (320×180, 1.000 s); the truncated one is "unknown", which is not a pass. The ZIP does not include the app or a license. SHA-256: `d3223d73bf42c7f8daab01b2dca9028c68b8bc0000bc4e3dfa0e0da159530b23`.
+
 ## License
 
 Templates: CC0 — copy and adapt freely.
